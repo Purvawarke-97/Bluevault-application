@@ -1,0 +1,80 @@
+Here you go!
+Below are two separate notes you can directly hand over to your students.
+One is written from a fresher’s perspective, and the other from an experienced professional’s perspective with detailed roles and responsibilities.
+
+---
+
+## 📌 1️⃣ Note for Fresher Students
+
+(You will explain as if you have personally did this project during training/college as a hands‑on project.)
+
+> Project Title: BlueVault Finance – Microservices Application on Kubernetes
+> Duration: Academic / Internship project
+
+Project Overview:
+We worked on a microservices‑based application called BlueVault Finance. The main page had links to multiple features such as SIP Calculator, EMI Calculator, and a Loan Application Form.
+When users clicked on these links, they were routed to the respective applications.
+
+We hosted the application on Kubernetes.
+To route traffic to different frontend services, we configured an NGINX Ingress Controller.
+Each microservice (frontend and backend) was containerized using Docker.
+We wrote CI/CD pipelines in Jenkins which were triggered on code push to GitHub. These pipelines:
+
+ Pulled the latest code from Git
+ Built and tagged Docker images
+ Pushed images to the container registry
+ Used `kubectl rollout` commands to deploy new versions in Kubernetes.
+
+We also configured an NGINX reverse proxy in the frontend containers so that frontend APIs could easily communicate with backend services inside the cluster.
+
+How I would explain this to an interviewer:
+“I have personally worked on a Kubernetes‑based project called BlueVault Finance. It is a microservices architecture where we had separate services for SIP Calculator, EMI Calculator, and Loan Application Form. We used NGINX ingress for routing, created Docker images, and deployed them using Kubernetes. For CI/CD, I configured Jenkins pipelines which automatically built, pushed images, and rolled out new versions on deployments. I also worked on setting up reverse proxy in NGINX so that frontend could talk to backend services.”
+
+---
+
+## 📌 2️⃣ Note for Experienced Professionals (2 years of experience)
+
+(They will explain as actual contributors in a production‑like environment, with roles & responsibilities.)
+
+> Project Title: BlueVault Finance – Microservices Application
+> Role: DevOps Engineer (or Platform Engineer)
+> Duration: 2 years
+
+Project Overview:
+BlueVault Finance is a microservices‑based financial platform that includes multiple modules:
+
+ SIP Calculator
+ EMI Calculator
+ Loan Application Form
+  All these were accessible via a main landing page. Clicking a module’s link would route users to the respective service.
+
+The application was deployed on Kubernetes clusters. We used an NGINX Ingress Controller to manage traffic routing to different frontend services.
+Each microservice had a frontend and backend. The frontend communicated with backend services via an NGINX reverse proxy configuration within the containers.
+
+Our entire workflow was integrated with Jenkins pipelines triggered by GitHub commits. The pipeline did the following:
+
+ Cloned code from different Git repositories (each microservice had its own repo)
+ Built and tested Docker images
+ Pushed the images to our container registry (ECR/DockerHub)
+ Executed `kubectl` commands to roll out new images to the respective Kubernetes deployments.
+
+---
+
+Roles & Responsibilities:
+✅ Designed and implemented CI/CD pipelines in Jenkins for microservices
+✅ Containerized applications using Docker and wrote optimized Dockerfiles
+✅ Maintained Kubernetes manifests (Deployments, Services, Ingress) and handled rollouts and rollbacks
+✅ Configured NGINX Ingress Controller for path‑based routing across multiple services
+✅ Set up reverse proxy rules in NGINX for frontend‑backend communication
+✅ Monitored deployments, debugged pod‑level issues, and ensured zero downtime during rollouts
+✅ Collaborated with developers to integrate build and deploy workflows with their Git repos
+✅ Ensured proper versioning and image tagging for smooth releases.
+
+---
+
+How you can explain to an interviewer:
+
+> “In my previous role, I spent about 2 years working on a project called BlueVault Finance. It’s a microservices‑based application deployed on Kubernetes with separate modules for SIP Calculation, EMI Calculation, and a Loan Application Form. I was responsible for designing and managing the CI/CD pipelines in Jenkins, which automated the process of building Docker images from multiple Git repositories, pushing them to our image repository, and updating Kubernetes deployments with zero downtime. I also configured the NGINX Ingress Controller for routing and handled NGINX reverse proxy configurations to enable frontend‑backend communication. Overall, I played a key role in containerization, deployment, and smooth functioning of the infrastructure.”
+
+---
+
